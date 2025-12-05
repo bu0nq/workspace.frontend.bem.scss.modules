@@ -1,0 +1,29 @@
+{
+  "name": "@bu0nq/workspace.frontend.bem.scss.modules",
+  "type": "module",
+  "version": "0.1.0",
+  "keywords": [
+    "workspace",
+    "frontend",
+    "bem",
+    "scss",
+    "modules"
+  ],
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bu0nq/workspace.frontend.bem.scss.modules.git"
+  },
+  "author": {
+    "name": "bu0nq",
+    "email": "hello@bu0nq.ru"
+  },
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/bu0nq/workspace.frontend.bem.scss.modules/issues"
+  },
+  "homepage": "https://github.com/bu0nq/workspace.frontend.bem.scss.modules#readme",
+  "publishConfig": {
+    "access": "public"
+  }
+}
